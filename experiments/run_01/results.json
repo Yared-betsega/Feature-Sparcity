@@ -1,0 +1,86 @@
+[
+  {
+    "Model": "LR \u2014 Full",
+    "Accuracy": 0.8865,
+    "Macro F1": 0.8706,
+    "Weighted F1": 0.8868
+  },
+  {
+    "Model": "LR \u2014 Sparse",
+    "Accuracy": 0.8555,
+    "Macro F1": 0.8339,
+    "Weighted F1": 0.8556
+  },
+  {
+    "Model": "RF \u2014 Full",
+    "Accuracy": 0.8797,
+    "Macro F1": 0.8603,
+    "Weighted F1": 0.8793
+  },
+  {
+    "Model": "RF \u2014 Sparse",
+    "Accuracy": 0.939,
+    "Macro F1": 0.9297,
+    "Weighted F1": 0.9391
+  },
+  {
+    "Model": "XGB \u2014 Full",
+    "Accuracy": 0.9655,
+    "Macro F1": 0.9603,
+    "Weighted F1": 0.9655
+  },
+  {
+    "Model": "XGB \u2014 Sparse",
+    "Accuracy": 0.9645,
+    "Macro F1": 0.9592,
+    "Weighted F1": 0.9645
+  },
+  {
+    "Model": "MLP \u2014 Full",
+    "Accuracy": 0.9581,
+    "Macro F1": 0.9522,
+    "Weighted F1": 0.9582
+  },
+  {
+    "Model": "MLP \u2014 Sparse",
+    "Accuracy": 0.9568,
+    "Macro F1": 0.9513,
+    "Weighted F1": 0.9568
+  },
+  {
+    "Model": "MLP \u2014 Full + L1",
+    "Accuracy": 0.9428,
+    "Macro F1": 0.9356,
+    "Weighted F1": 0.943
+  },
+  {
+    "Model": "TT-A",
+    "Accuracy": 0.9756,
+    "Macro F1": 0.9726,
+    "Weighted F1": 0.9755
+  },
+  {
+    "Model": "TT-B",
+    "Accuracy": 0.9757,
+    "Macro F1": 0.9726,
+    "Weighted F1": 0.9758
+  },
+  {
+    "Model": "TT-C",
+    "Accuracy": 0.9806,
+    "Macro F1": 0.9783,
+    "Weighted F1": 0.9806
+  },
+  {
+    "Model": "TT-D",
+    "Accuracy": 0.9741,
+    "Macro F1": 0.9706,
+    "Weighted F1": 0.9741
+  },
+  {
+    "Model": "TT-E",
+    "Accuracy": 0.9789,
+    "Macro F1": 0.9761,
+    "Weighted F1": 0.9789
+  }
+]
