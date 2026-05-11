@@ -21,6 +21,7 @@ Usage
 
 import argparse
 import os
+import urllib.request
 
 import numpy as np
 import pandas as pd
@@ -44,6 +45,22 @@ CSV_DEFAULT = (
     "NYC_Building_Energy_and_Water_Data_Disclosure_for_Local_Law_84_2023_to_Present_"
     "(Data_for_Calendar_Year_2022-Present)_20260501.csv"
 )
+
+DATASET_URL = (
+    "https://data.cityofnewyork.us/api/views/5zyy-y8am/rows.csv?accessType=DOWNLOAD"
+)
+
+
+def fetch_dataset_if_missing(csv_path: str = CSV_DEFAULT) -> None:
+    """Download the NYC LL84 CSV from NYC Open Data if it is not already present."""
+    if os.path.isfile(csv_path):
+        return
+    print(f"Dataset not found at '{csv_path}'.")
+    print(f"Downloading from NYC Open Data (~150 MB)…")
+    os.makedirs(os.path.dirname(os.path.abspath(csv_path)), exist_ok=True)
+    urllib.request.urlretrieve(DATASET_URL, csv_path)
+    print(f"Download complete → {os.path.abspath(csv_path)}")
+
 
 
 def score_to_grade(score) -> str:
@@ -177,4 +194,5 @@ if __name__ == "__main__":
     parser.add_argument("--csv",     default=CSV_DEFAULT, help="Path to raw CSV file.")
     parser.add_argument("--out-dir", default="data",       help="Root output directory.")
     args = parser.parse_args()
+    fetch_dataset_if_missing(args.csv)
     build_dataset(csv_path=args.csv, out_dir=args.out_dir)
